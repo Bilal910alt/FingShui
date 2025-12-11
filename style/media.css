@@ -1,0 +1,543 @@
+
+@media(max-width:1144px){
+    .sell_box {
+        gap: 10px;
+    }
+    
+    .sell_card {
+        min-height: 180px;
+        min-width: 180px;
+        gap: 10px;
+        padding: 18px;
+    }
+    .card_title3 {
+        font-size: 20px;
+        margin-top: 220px;
+    }
+    .btn2 {
+        font-size: 20px;
+        padding: 18px 45px;
+        margin-top: 18px;
+    }
+    .basket{
+        padding: 15px;
+        margin-right: 5px;
+
+    }
+    .favorite{
+        padding: 15px;
+    }
+
+}
+
+@media(max-width:1070px){
+    .footer_box{
+        flex-direction: column;
+        align-items: center;
+    }
+    .footer_list{
+        gap: 80px;
+        margin-bottom: 20px;
+    
+    }
+    .footer_right{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .footer_app{
+        margin-right: 0;
+    }
+    .sell_box {
+        gap: 8px;
+    }
+    
+    .sell_card {
+        min-height: 175px;
+        min-width: 175px;
+        gap: 8px;
+        padding: 16px;
+    }
+    .card_title3 {
+        font-size: 18px;
+        margin-top: 210px;
+    }
+    .btn2 {
+        font-size: 20px;
+        padding: 14px 44px;
+        margin-top: 15px;
+    }
+    .basket{
+        padding: 14px;
+        margin-right: 5px;
+        margin-left: 50px;
+        
+
+    }
+    .favorite{
+        padding: 14px;
+    }
+
+}
+
+@media(max-width:1000px) {
+    .imgg{
+        height: 400px;
+    }
+    .sell_box {
+        display: flex;
+        flex-wrap: wrap;
+        max-width: 710px;
+        margin: 0 auto;
+        gap: 10px;
+    }
+    .sell_card{
+        min-height: 479px;
+        min-width: 350px;
+        padding: 20px;
+        margin-right: auto;
+        margin-left: auto;
+    }
+
+    .nav_mobile {
+        display: flex;
+        list-style: none;
+        align-items: center;
+        justify-content: space-between;
+        position: fixed;
+        bottom: 0;
+        width: 100%;
+        padding: 20px;
+        background-color: rgba(255, 255, 255, 0.322);
+        backdrop-filter: blur(15px);
+        z-index: 99;
+
+    }
+
+    .nav_mobile_link {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-decoration: none;
+        font-family: var(--tm);
+        font-weight: 400;
+        font-size: 14px;
+        color: var(--black);
+        gap: 5px;
+    }
+
+    .nav_mobile_link img {
+        width: 30px;
+        height: 30px;
+    }
+
+    .nav_list {
+        display: none;
+    }
+
+    .intro_title {
+        font-size: 50px;
+
+    }
+
+    .intro_text {
+        font-size: 18px;
+    }
+
+    .btn {
+        font-size: 22px;
+        padding: 20px 90px;
+    }
+
+    .basic_title {
+        font-size: 36px;
+    }
+
+    .title {
+        font-size: 22px;
+        margin-top: 36px;
+        margin-bottom: 18px;
+    }
+
+    .title_text {
+        font-size: 15px;
+        margin-bottom: 50px;
+    }
+
+    .shop_card {
+        min-height: 240px;
+        min-width: 380px;
+        padding: 22px;
+
+    }
+
+    .shop {
+        margin-top: 120px;
+        margin-bottom: 120px;
+    }
+
+    .discount {
+        background-color: var(--black);
+        padding: 17px 40px;
+        text-decoration: none;
+    }
+
+    .discount span {
+        font-family: var(--tm);
+        font-weight: 400;
+        font-size: 24px;
+        line-height: 100%;
+        color: var(--white);
+    }
+
+    .card_title {
+        font-size: 22px;
+        margin-top: 122px;
+    }
+
+    .card_text {
+        gap: 10px;
+        margin-top: 17px;
+    }
+
+    .text {
+        font-size: 22px;
+    }
+
+    .price {
+        font-size: 22px;
+        margin-top: 20px
+    }
+
+    .card_title2 {
+        font-size: 22px;
+        margin-top: 470px;
+    }
+}
+
+
+
+@media(max-width:900px){
+    .footer_list{
+        gap: 60px;
+        margin-bottom: 20px;
+    }
+    .footer {
+        padding: 80px 0 100px 0;
+    }
+    .About{
+        margin-top: 95px;
+        margin-bottom: 95px;
+    }
+    
+    .intro {
+        height: 500px;
+    }
+    .intro_title {
+        font-size: 45px;
+
+    }
+
+    .intro_text {
+        font-size: 16px;
+    }
+
+    .btn {
+        font-size: 20px;
+        padding: 18px 80px;
+    }
+
+    .basic_title {
+        font-size: 30px;
+        margin: 0 auto;
+    }
+
+    .title {
+        font-size: 19px;
+        margin-top: 30px;
+        margin-bottom: 16px;
+    }
+
+    .title_text {
+        font-size: 15px;
+        margin-bottom: 45px;
+    }
+
+    .shop_card {
+        min-height: 220px;
+        min-width: 360px;
+        padding: 20px;
+
+    }
+
+    .shop {
+        margin-top: 90px;
+        margin-bottom: 90px;
+    }
+
+    .discount {
+        background-color: var(--black);
+        padding: 15px 38px;
+        text-decoration: none;
+    }
+
+    .discount span {
+        font-size: 22px;
+    }
+
+    .card_title {
+        font-size: 20px;
+        margin-top: 112px;
+    }
+
+    .card_text {
+        gap: 8px;
+        margin-top: 16px;
+    }
+
+    .text {
+        font-size: 20px;
+    }
+
+    .price {
+        font-size: 20px;
+        margin-top: 16px
+    }
+
+    .card_title2 {
+        font-size: 20px;
+        margin-top: 460px;
+    }
+}
+
+@media(max-width:770px){
+    .About{
+        margin-top: 80px;
+        margin-bottom: 80px;
+    }
+    
+    .sell_box {
+        flex-wrap: nowrap;
+        overflow: hidden;
+        overflow-x: scroll;
+    }
+    .sell_card{
+        flex-shrink: 0;
+        min-height: 450px;
+        min-width: 350px;
+        padding: 20px;
+    }
+    .basket{
+        padding: 15px;
+        margin-right: 5px;
+        margin-left: 82px;
+
+    }
+    .favorite{
+        padding: 15px;
+    }
+
+
+    .intro {
+        height: 480px;
+    }
+    .intro_title {
+        font-size: 35px;
+        
+
+    }
+
+    .intro_text {
+        font-size: 15px;
+        margin-top: 20px;
+        margin-bottom: 40px;
+    }
+
+    .btn {
+        font-size: 17px;
+        padding: 14px 50px;
+    }
+
+    .basic_title {
+        font-size: 28px;
+        border-bottom: 4px solid var(--black);
+        width: max-content;
+    }
+    .basic_title::after {
+        content: "";
+        width: 0;
+        height: 0;
+}
+
+    .title {
+        font-size: 16px;
+        margin-top: 20px;
+        margin-bottom: 13px;
+    }
+
+    .title_text {
+        font-size: 14px;
+        margin-bottom: 30px;
+    }
+
+    .shop_card {
+        min-height: 300px;
+        min-width: 280px;
+        padding: 20px;
+        margin-right: auto;
+        margin-left: auto;
+
+    }
+    .shop_box {
+        display: flex;
+        flex-wrap: wrap;
+        max-width: 570px;
+        margin: 0 auto;
+        gap: 10px;
+    }
+
+    .shop {
+        margin-top: 35px;
+        margin-bottom: 35px;
+    }
+
+    .discount {
+        padding: 13px 33px;
+    }
+
+    .discount span {
+        font-size: 17px;
+    }
+
+    .card_title {
+        font-size: 18px;
+        margin-top: 132px;
+    }
+
+    .card_text {
+        gap: 8px;
+        margin-top: 10px;
+    }
+
+    .text {
+        font-size: 17px;
+    }
+
+    .price {
+        font-size: 17px;
+        margin-top: 18px
+    }
+
+    .card_title2 {
+        font-size: 18px;
+        margin-top: 132px;
+    }
+}
+@media(max-width:570px){
+    .footer_list{
+        gap: 30px;
+    }
+    .footer{
+        padding: 40px 0 100px 0;
+    }
+    .About{
+        margin-top: 56px;
+        margin-bottom: 56px;
+    }
+    
+    .imgg{
+    height: 390px;}
+    .shop_card {
+        min-height: 280px;
+        min-width: 260px;
+    }
+    .intro_title {
+        font-size: 30px;
+        
+
+    }
+
+    .intro_text {
+        font-size: 14px;
+        margin-top: 15px;
+        margin-bottom: 20px;
+    }
+
+    .btn {
+        font-size: 17px;
+        padding: 14px 38px;
+    }
+
+    .basic_title {
+        font-size: 28px;
+
+    }
+    .title {
+        font-size: 16px;
+        margin-top: 12px;
+        margin-bottom: 12px;
+    }
+
+    .title_text {
+        font-size: 14px;
+        margin-bottom: 15px;
+    }
+    .shop {
+        margin-top: 22px;
+        margin-bottom: 22px;
+    }
+
+    .discount {
+        padding: 13px 26px;
+    }
+
+    .discount span {
+        font-size: 14px;
+    }
+
+    .card_title {
+        font-size: 16px;
+        margin-top: 112px;
+    }
+
+    .card_text {
+        gap: 8px;
+        margin-top: 8px;
+    }
+
+    .text {
+        font-size: 16px;
+    }
+
+    .price {
+        font-size: 18px;
+        margin-top: 10px
+    }
+
+    .card_title2 {
+        font-size: 16px;
+        margin-top: 112px;
+    }
+}
+@media(max-width:490px){
+    .footer_list{
+        gap: 15px;
+    }
+    .footer {
+        padding: 40px 0 100px 0;
+    }
+    .About{
+        margin-top: 38px;
+        margin-bottom: 38px;
+    }
+    
+    .title_text {
+        -webkit-line-clamp: 2;
+        line-height: 130%;
+        display: -webkit-box;
+        -webkit-line-clamp: 5;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        overflow-y: scroll;
+    }
+}
